@@ -1,0 +1,10 @@
+../Core/Src/main.c:74:6:Clock_Init_72MHz	4
+../Core/Src/main.c:111:6:GPIO_Init	1
+../Core/Src/main.c:149:6:TIM3_PWM_Init	1
+../Core/Src/main.c:179:6:SysTick_Init	1
+../Core/Src/main.c:194:6:SysTick_Handler	1
+../Core/Src/main.c:198:10:Get_Ticks	1
+../Core/Src/main.c:210:6:Motor_SetPWM	3
+../Core/Src/main.c:237:6:Button_Task	12
+../Core/Src/main.c:304:6:Motor_Task	7
+../Core/Src/main.c:340:5:main	1
